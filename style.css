@@ -1,0 +1,27 @@
+body {
+  background-color: #0d1117;
+  color: #00c2ff;
+  font-family: 'Courier New', monospace;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.title {
+  margin-bottom: 10px;
+  font-size: 24px;
+}
+
+#gameCanvas {
+  background-color: #161b22;
+  border: 2px solid #00c2ff;
+}
+
+.info {
+  margin-top: 10px;
+  color: #9be3ff;
+  font-size: 14px;
+}
